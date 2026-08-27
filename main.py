@@ -1,7 +1,7 @@
 import csv
 import os
 
-name = input("Enter student name: ")
+name = input("Enter student full name: ")
 Subjects = ["Python","Database", "Maths", "English", "Computer"]
 
 m1 = int(input("Enter marks in Subject 1: "))
