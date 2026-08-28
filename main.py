@@ -12,6 +12,7 @@ m5 = int(input("Enter marks in Subject 5: "))
 
 total = m1 + m2 + m3 + m4 + m5
 average = total / 5
+cgpa = average / 9.5
 
 print("\n----- Student Report -----")
 print("Student Name:", name)
