@@ -1,4 +1,5 @@
 <<<<<<< HEAD
+<<<<<<< HEAD
 # Student Marks Analyzer
 A simple pyhton project that calculates marks, average, grade & pass/fail status.
 
@@ -30,3 +31,6 @@ This project currently uses:
 2) Open the terminal & run.
 '''bash
 python main.py
+=======
+# Student-Marks-Analyzer
+>>>>>>> 09c9cbca164ee7b04a1712db5346c4552ebca314
